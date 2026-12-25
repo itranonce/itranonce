@@ -1,43 +1,50 @@
-<img src="./assets/sail.png" width="100%" alt="Founder of Tetravelis · A scarlet sail in a moonlit bay">
+<img src="./assets/itran/moonrise.png" width="100%" alt="Itran Once · The Oncemancer. A scarlet sail under a full moon.">
 
-I built four bots for my own Discord servers. Now I’m bringing them together in [**Tetravelis**](https://tetravelis.github.io/) so other communities can manage them from one dashboard.
+I’m **Itran**, founder of [**Tetravelis**](https://github.com/Tetravelis). I built four bots for my own Discord servers. Now I’m building a single dashboard so other communities can run them too.
 
-I work mostly in **Python** and **TypeScript**. I also build desktop apps and command-line tools in **Rust**.
+I write backends in **Python**, build interfaces with **React** and **TypeScript**, and use **Rust** for desktop apps and command-line tools.
 
 ## Selected projects
 
-**[shotpot](https://github.com/raidshadowmc-sudo/shotpot)** · Rust, Tauri, TypeScript  
-Capture, annotate and redact screenshots on Windows. Everything runs locally.
+**[shotpot](https://github.com/itranonce/shotpot)** · Rust, Tauri, TypeScript  
+Capture, annotate and redact screenshots on Windows. Pin a screenshot above other windows and keep everything on your machine.
 
-**[winpilot](https://github.com/raidshadowmc-sudo/winpilot)** · Python  
-Automate Windows apps using UI controls, with OCR and computer vision for elements that are hard to target.
+**[winpilot](https://github.com/itranonce/winpilot)** · Python  
+Automate Windows apps using UI controls. When an app hides a button from the accessibility tree, use OCR or computer vision to find it on screen.
 
-**[binfence](https://github.com/raidshadowmc-sudo/binfence)** · Rust  
-Compare compiled releases in CI and flag security protections that disappeared between builds.
+**[binfence](https://github.com/itranonce/binfence)** · Rust  
+Catch security regressions in CI by comparing a compiled release with a known baseline. Export findings as SARIF.
 
 <details>
-<summary>Four more open-source projects</summary>
+<summary>More open-source projects</summary>
 
-- [binlens](https://github.com/raidshadowmc-sudo/binlens) inspects PE, ELF and Mach-O binaries.
-- [msucat](https://github.com/raidshadowmc-sudo/msucat) searches the Microsoft Update Catalog and verifies downloaded files.
-- [wabakit](https://github.com/raidshadowmc-sudo/wabakit) is an async Python SDK for the WhatsApp Business Cloud API, with a local webhook simulator.
-- [solvang](https://github.com/raidshadowmc-sudo/solvang-shopify-theme) is a Shopify furniture theme with interactive room scenes and finish swatches.
+- **[binlens](https://github.com/itranonce/binlens)** inspects PE, ELF and Mach-O binaries.
+- **[msucat](https://github.com/itranonce/msucat)** searches the Microsoft Update Catalog and verifies downloaded files.
+- **[wabakit](https://github.com/itranonce/wabakit)** is an async Python SDK for the WhatsApp Business Cloud API with a local webhook simulator.
+- **[solvang](https://github.com/itranonce/solvang-shopify-theme)** is a Shopify theme for furniture stores with interactive room scenes and finish swatches.
 
 </details>
 
-## Tetravelis · Four sails, one dashboard
+## Tetravelis · Four sails. One direction.
 
-<img src="./assets/Monitor.svg" width="20" align="absmiddle" alt=""> **Sivrek** · Moderate chats and review the audit log.  
-<img src="./assets/Economy.svg" width="20" align="absmiddle" alt=""> **Avruni** · Reward members and run a role shop.  
-<img src="./assets/Events.svg" width="20" align="absmiddle" alt=""> **Iskivu** · Schedule events across time zones and track RSVPs.  
-<img src="./assets/Partners.svg" width="20" align="absmiddle" alt=""> **Lynvok** · Manage partnerships and track activity across servers.
+<img src="./assets/itran/Monitor.svg" width="20" alt=""> **Sivrek** · Moderate chat and review the audit log.  
+<img src="./assets/itran/Economy.svg" width="20" alt=""> **Avruni** · Reward members and run a role shop.  
+<img src="./assets/itran/Events.svg" width="20" alt=""> **Iskivu** · Schedule events across time zones and track RSVPs.  
+<img src="./assets/itran/Partners.svg" width="20" alt=""> **Lynvok** · Manage partnerships and track activity across servers.
 
-[Website](https://tetravelis.github.io/) · [GitHub organization](https://github.com/Tetravelis) · [Service status](https://tetravelis.github.io/status.html) · [Discord support](https://discord.gg/U7dYrdTNHj)
+[Website](https://tetravelis.github.io/) · [Status](https://tetravelis.github.io/status.html) · [Discord support](https://discord.gg/U7dYrdTNHj)
 
 <details>
-<summary>Infrastructure and private projects</summary>
+<summary>Behind the scenes</summary>
 
 I run the bots on Linux with systemd, PostgreSQL and SQLite. I maintain the status feed, incident alerts and encrypted nightly backups.
+
+You can follow Tetravelis on [Telegram](https://t.me/Tetravelis), [X](https://x.com/Tetravelis) and [YouTube](https://www.youtube.com/@Tetravelis).
+
+</details>
+
+<details>
+<summary>Two private projects</summary>
 
 **KALEXIDA** is a bilingual tournament platform with interactive brackets, map vetoes and Discord sign-in. I built it with React, TypeScript, Express and PostgreSQL.
 
@@ -48,3 +55,12 @@ I run the bots on Linux with systemd, PostgreSQL and SQLite. I maintain the stat
 ---
 
 **Reach me** · [Discord](https://discord.com/users/697361147887616020) · [Email](mailto:tetravelis@gmail.com)
+
+<details>
+<summary>Why “Itran Once”?</summary>
+
+Put a space after the first two letters.
+
+> *It ran once. I was there.*
+
+</details>
