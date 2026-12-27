@@ -1,6 +1,6 @@
 <img src="./assets/itran/moonrise.png" width="100%" alt="Itran Once · The Oncemancer. A scarlet sail under a full moon.">
 
-I’m **Itran**, founder of [**Tetravelis**](https://github.com/Tetravelis). I built four bots for my own Discord servers. Now I’m building a single dashboard so other communities can run them too.
+I’m **Itran**, founder of [**Tetravelis**](https://github.com/Tetravelis). I built four bots for my own Discord servers and run them behind a live [web dashboard](https://app.tetravelis.workers.dev) with Discord sign-in so other communities can use them too.
 
 I write backends in **Python**, build interfaces with **React** and **TypeScript**, and use **Rust** for desktop apps and command-line tools.
 
@@ -30,16 +30,16 @@ Catch security regressions in CI by comparing a compiled release with a known ba
 <img src="./assets/itran/Monitor.svg" width="20" alt=""> **Sivrek** · Moderate chat and review the audit log.  
 <img src="./assets/itran/Economy.svg" width="20" alt=""> **Avruni** · Reward members and run a role shop.  
 <img src="./assets/itran/Events.svg" width="20" alt=""> **Iskivu** · Schedule events across time zones and track RSVPs.  
-<img src="./assets/itran/Partners.svg" width="20" alt=""> **Lynvok** · Manage partnerships and track activity across servers.
+<img src="./assets/itran/Partners.svg" width="20" alt=""> **Lynvok** · Manage partnerships, invite links and activity across servers (public, non-admin setup).
 
-[Website](https://tetravelis.github.io/) · [Status](https://tetravelis.github.io/status.html) · [Discord support](https://discord.gg/U7dYrdTNHj)
+[Dashboard](https://app.tetravelis.workers.dev) · [Website](https://tetravelis.github.io/) · [Status](https://tetravelis.github.io/status.html) · [Discord support](https://discord.gg/U7dYrdTNHj)
 
 <details>
 <summary>Behind the scenes</summary>
 
-I run the bots on Linux with systemd, PostgreSQL and SQLite. I maintain the status feed, incident alerts and encrypted nightly backups.
+I run the bots on Linux with systemd, PostgreSQL and SQLite, connected to the web dashboard through Cloudflare Workers and Tunnel. I maintain the 90-day status feed, maintenance log, incident alerts and encrypted nightly backups.
 
-You can follow Tetravelis on [Telegram](https://t.me/Tetravelis), [X](https://x.com/Tetravelis) and [YouTube](https://www.youtube.com/@Tetravelis).
+You can follow Tetravelis on [Telegram](https://t.me/Tetravelis), [X](https://x.com/Tetravelis), [YouTube](https://www.youtube.com/@Tetravelis), [TikTok](https://www.tiktok.com/@tetravelis), [Instagram](https://www.instagram.com/tetravelis) and [Pinterest](https://www.pinterest.com/tetravelis/).
 
 </details>
 
